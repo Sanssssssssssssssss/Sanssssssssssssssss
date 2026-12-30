@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Workshop log, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 222, Total Commits  (last year) : 1393, Total PRs: 58, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 222, Total Commits  (last year) : 1395, Total PRs: 58, Contributed to (last year): 2</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 88.83969808824826;
+        stroke-dashoffset: 88.83482884626464;
       }
     }
   
@@ -203,7 +203,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >1</text>
+      >2</text>
     </g>
   </g>
     </svg>
